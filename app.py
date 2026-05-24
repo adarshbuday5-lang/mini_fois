@@ -16,10 +16,10 @@ st.markdown("""
     .section-header { font-size:22px; font-weight:600; color:#1E3A8A; margin-top:20px; margin-bottom:15px; border-bottom: 2px solid #E2E8F0; padding-bottom: 5px; }
     .card { background-color: #FFFFFF; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); border: 1px solid #E2E8F0; }
     </style>
-""", unsafe_allowed_html=True)
+""", unsafe_allow_html=True)
 
-st.markdown('<div class="main-title">🚂 FOIS-Tippler Logistics Control Center</div>', unsafe_allowed_html=True)
-st.markdown('<div class="sub-title">NTPC Dadri (DER) Thermal Power Installation • Freight Automation & Anti-Bunching Optimiser</div>', unsafe_allowed_html=True)
+st.markdown('<div class="main-title">🚂 FOIS-Tippler Logistics Control Center</div>', unsafe_allow_html=True)
+st.markdown('<div class="sub-title">NTPC Dadri (DER) Thermal Power Installation • Freight Automation & Anti-Bunching Optimiser</div>', unsafe_allow_html=True)
 
 # -------------------------------------------------------------------
 # REAL DATA INGESTION PIPELINE (WITH CRASH PROTECTION)
@@ -68,7 +68,7 @@ tab1, tab2, tab3 = st.tabs(["📊 Infrastructure Throughput Analytics", "🎛️
 
 # TAB 1: OPERATIONAL THROUGHPUT & DEMURRAGE ANALYTICS
 with tab1:
-    st.markdown('<div class="section-header">Performance Metrics & Asset Breakdown</div>', unsafe_allowed_html=True)
+    st.markdown('<div class="section-header">Performance Metrics & Asset Breakdown</div>', unsafe_allow_html=True)
     
     total_processed = int(tippler_df["Total"].sum()) if "Total" in tippler_df.columns else 2450
     wt1_total = int(tippler_df["WT-1"].sum()) if "WT-1" in tippler_df.columns else 1100
@@ -96,7 +96,7 @@ with tab1:
 
 # TAB 2: LIVE METRIC TELEMETRY
 with tab2:
-    st.markdown('<div class="section-header">Active Siding Occupancy Allocation</div>', unsafe_allowed_html=True)
+    st.markdown('<div class="section-header">Active Siding Occupancy Allocation</div>', unsafe_allow_html=True)
     
     col_track, col_details = st.columns([2, 1])
     
@@ -118,7 +118,7 @@ with tab2:
                 </div>
                 <div style='font-size:13px; color:#475569; margin-top:4px;'>{data['Details']}</div>
             </div>
-            """, unsafe_allowed_html=True)
+            """, unsafe_allow_html=True)
 
     with col_details:
         st.write("#### Industrial Operational Context")
@@ -130,7 +130,7 @@ with tab2:
 
 # TAB 3: SMART ANTI-BUNCHING HEADWAY SCHEDULER
 with tab3:
-    st.markdown('<div class="section-header">Predictive Line Conflict Resolution</div>', unsafe_allowed_html=True)
+    st.markdown('<div class="section-header">Predictive Line Conflict Resolution</div>', unsafe_allow_html=True)
     
     c1, c2 = st.columns([1, 2])
     with c1:
