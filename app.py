@@ -89,7 +89,7 @@ with tab1:
         title="Impact of Rail Line Bunching on Total Plant Cycle Turnaround Times",
         xaxis=dict(title="Operational Month"),
         yaxis=dict(title="Number of Bunching Delays Locked", side="left"),
-        yaxis=2=dict(title="Mean Cycle Hours (R&D to R&D)", side="right", overlaying="y", showgrid=False),
+        yaxis2=dict(title="Mean Cycle Hours (R&D to R&D)", side="right", overlaying="y", showgrid=False),
         legend=dict(x=0.01, y=0.99)
     )
     st.plotly_chart(fig_trend, use_container_width=True)
